@@ -1,12 +1,12 @@
 :root {
-  --turquoise-deep: #072d37;
-  --turquoise: #0c4655;
-  --turquoise-card: #105567;
-  --turquoise-light: #166e85;
-  --gold: #c68616;
-  --gold-light: #f4b41a;
-  --text-light: #f0f7f8;
-  --text-muted: #cbe2e6;
+  --turquoise-deep: #071e26;
+  --turquoise: #0f3644;
+  --turquoise-card: #164859;
+  --turquoise-light: #20637a;
+  --gold: #e6a832;
+  --gold-light: #ffd166;
+  --text-light: #fcfaf5;
+  --text-muted: #d2e0e5;
 }
 
 * {
@@ -242,6 +242,7 @@ nav a.active {
 }
 
 .form-group input,
+.form-group select,
 .form-group textarea {
   width: 100%;
   padding: 0.7rem;
@@ -253,6 +254,7 @@ nav a.active {
 }
 
 .form-group input:focus,
+.form-group select:focus,
 .form-group textarea:focus {
   outline: none;
   border-color: var(--gold-light);
